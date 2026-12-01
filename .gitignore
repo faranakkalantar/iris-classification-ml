@@ -1,19 +1,54 @@
+
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
 .venv/
 venv/
-.env
+env/
+ENV/
 
-# Generated outputs
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Generated machine learning artifacts
 artifacts/*
 !artifacts/.gitkeep
+
+# Generated charts and reports
 reports/figures/*
 !reports/figures/.gitkeep
 
-# Editors / OS
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Type checking and linting
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+# Editors
 .vscode/
 .idea/
+.spyderproject
+.spyproject
+
+# Operating systems
 .DS_Store
 Thumbs.db
